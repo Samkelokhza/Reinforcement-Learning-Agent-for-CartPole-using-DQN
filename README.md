@@ -16,6 +16,4 @@ This implementation uses PyTorch to build and train the neural networks that app
 *   **ε-Greedy Exploration:** Balances exploration (taking random actions) and exploitation (taking the best-known action) by decaying the epsilon value over time.
 *   **Early Stopping:** Automatically stops training once the environment is solved (average reward ≥ 475 over 100 episodes).
 
-## Prerequisites
-Before running the project, ensure you have **Python 3.8+** installed on your system. 
 
